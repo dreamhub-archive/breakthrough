@@ -1,0 +1,19 @@
+"a" = (/turf/bg,/area)
+"b" = (/turf/board/light,/area)
+"c" = (/turf/board/dark,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaa
+aaaaaaaaaaaa
+aabcbcbcbcaa
+aacbcbcbcbaa
+aabcbcbcbcaa
+aacbcbcbcbaa
+aabcbcbcbcaa
+aacbcbcbcbaa
+aabcbcbcbcaa
+aacbcbcbcbaa
+aaaaaaaaaaaa
+aaaaaaaaaaaa
+aaaaaaaaaaaa
+"}
