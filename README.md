@@ -17,7 +17,7 @@ Most of those files are not the game: they are bundled rendered fonts and the Dm
 | **Contents** | 5 source files · 1 map · 4 icon sheets · 5 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/breakthrough
+https://atomixentertainment.org/breakthrough
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
